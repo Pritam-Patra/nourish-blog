@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+.venv/
+site/public/
+site/resources/
+site/.hugo_build.lock
+shorts_work/
+logs/
+.wrangler/
+.DS_Store
+Thumbs.db
+
+# Credentials: never commit
+.env
+.env.*
+*.local.json
+*.pem
+*.key
+id_*
+
+# Private files fetched while a workflow runs (see .github/actions/private-files)
+/.private/
+/products/
+/assets/
+/functions/
+/site/static/files/
+/site/static/dl-*/
+/site/static/books/
+/site/static/_headers
+/site/content/books/
+*.pdf

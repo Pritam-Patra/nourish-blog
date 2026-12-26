@@ -1,0 +1,42 @@
+<!-- Structured data for search engines. WebSite schema on the homepage;
+     Recipe schema (drives Google's rich recipe snippets -- star ratings,
+     cook time, photo, directly in search results) for articles flagged
+     as a real recipe; plain BlogPosting schema otherwise. Built with
+     Hugo's dict/merge/jsonify so the JSON is always well-formed, rather
+     than hand-interpolated strings. -->
+{{ if .IsHome }}
+  {{ $data := dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL }}
+  <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{ else if .IsPage }}
+  {{ $cover := (.Params.cover | default "/covers/default.png") | absURL }}
+  {{ if .Params.is_recipe }}
+    {{ $data := dict
+      "@context" "https://schema.org"
+      "@type" "Recipe"
+      "name" .Title
+      "image" (slice $cover)
+      "datePublished" (.Date.Format "2006-01-02")
+      "description" .Description
+      "recipeIngredient" .Params.ingredients
+      "author" (dict "@type" "Organization" "name" .Site.Title)
+    }}
+    {{ if .Params.prep_time_minutes }}{{ $data = merge $data (dict "prepTime" (printf "PT%vM" .Params.prep_time_minutes)) }}{{ end }}
+    {{ if .Params.cook_time_minutes }}{{ $data = merge $data (dict "cookTime" (printf "PT%vM" .Params.cook_time_minutes)) }}{{ end }}
+    {{ if .Params.servings }}{{ $data = merge $data (dict "recipeYield" (printf "%v" .Params.servings)) }}{{ end }}
+    {{ with .Params.references }}{{ $c := slice }}{{ range . }}{{ $c = $c | append (dict "@type" "ScholarlyArticle" "name" .title "url" .url "datePublished" .year) }}{{ end }}{{ $data = merge $data (dict "citation" $c) }}{{ end }}
+    <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+  {{ else }}
+    {{ $data := dict
+      "@context" "https://schema.org"
+      "@type" "BlogPosting"
+      "headline" .Title
+      "image" (slice $cover)
+      "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
+      "description" .Description
+      "author" (dict "@type" "Organization" "name" .Site.Title)
+      "publisher" (dict "@type" "Organization" "name" .Site.Title "url" ("/" | absURL) "logo" (dict "@type" "ImageObject" "url" ("app-icon.png" | absURL) "width" 512 "height" 512))
+    }}
+    {{ with .Params.references }}{{ $c := slice }}{{ range . }}{{ $c = $c | append (dict "@type" "ScholarlyArticle" "name" .title "url" .url "datePublished" .year) }}{{ end }}{{ $data = merge $data (dict "citation" $c) }}{{ end }}
+    <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+  {{ end }}
+{{ end }}

@@ -1,0 +1,137 @@
+name: Autonomous Content Publish
+
+on:
+  schedule:
+    - cron: "30 18 * * *"  # daily 18:30 UTC = 00:00 IST
+  workflow_dispatch:
+    inputs:
+      photos_only:
+        description: "Only fix/add article photos and redeploy (no new article, no social posts)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+
+      - name: Fetch private files
+        uses: ./.github/actions/private-files
+        with:
+          ssh-key: ${{ secrets.PRIVATE_REPO_DEPLOY_KEY }}
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.11"
+
+      - run: pip install -r requirements.txt
+
+      - name: Generate new content
+        if: ${{ !inputs.photos_only }}
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ARTICLES_PER_RUN: ${{ vars.ARTICLES_PER_RUN || '1' }}
+          AMAZON_ASSOCIATE_TAG: ${{ vars.AMAZON_ASSOCIATE_TAG }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          TOGETHER_API_KEY: ${{ secrets.TOGETHER_API_KEY }}
+          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        working-directory: scripts
+        run: python safe_run.py orchestrator.py
+
+      # Reuse the e-book photo library: ingredient photo strips and
+      # matching dish covers for existing articles.
+      # Add peer-reviewed research + references to up to 2 older articles.
+      - name: Upgrade older articles with research
+        if: ${{ !inputs.photos_only }}
+        continue-on-error: true
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        working-directory: scripts
+        run: python safe_run.py refresh_research.py
+
+      # Also retries AI photos for posts that still have none.
+      - name: Update article photos
+        env:
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          TOGETHER_API_KEY: ${{ secrets.TOGETHER_API_KEY }}
+          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        working-directory: scripts
+        run: python safe_run.py backfill_photos.py
+
+      # 301s from /posts/<slug>/ to the dated URL (old shared links).
+      - name: Sync slug redirects
+        working-directory: scripts
+        run: python safe_run.py sync_redirects.py
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3
+        with:
+          hugo-version: "0.169.0"
+          extended: true
+
+      - name: Build site (validation gate -- abort before publishing on failure)
+        run: hugo --minify
+        working-directory: site
+
+      - name: Commit and push generated content
+        run: |
+          git config user.name "autonomous-content-bot"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p data site/content/posts site/static/covers site/static/images/posts site/static/pins site/static/ingredients site/data
+          git add data/ site/content/posts/ site/static/covers/ site/static/images/posts/ site/static/_redirects site/static/pins/ site/static/ingredients/ site/data/
+          python scripts/public_guard.py repo
+          git diff --cached --quiet || git commit -m "Automated content run $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git pull --rebase
+          git push
+
+      # New/changed URLs = built sitemap vs live sitemap (before deploy).
+      - name: List new and changed pages
+        working-directory: scripts
+        run: python safe_run.py index_changes.py diff "$RUNNER_TEMP/changed-urls.txt"
+
+      - name: Check the paid downloads are in the build
+        run: python scripts/public_guard.py deploy
+
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4.177.0 pages deploy site/public --project-name=autonomous-money-making-system --branch=master
+
+      - name: Ping search engines (IndexNow) for new and changed pages
+        working-directory: scripts
+        run: python safe_run.py index_changes.py ping "$RUNNER_TEMP/changed-urls.txt"
+
+      - name: Post to Pinterest
+        if: ${{ !inputs.photos_only }}
+        env:
+          PINTEREST_CLIENT_ID: ${{ secrets.PINTEREST_CLIENT_ID }}
+          PINTEREST_CLIENT_SECRET: ${{ secrets.PINTEREST_CLIENT_SECRET }}
+          PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+          PINTEREST_BOARD_NAME: ${{ vars.PINTEREST_BOARD_NAME }}
+        working-directory: scripts
+        run: python safe_run.py post_pins.py
+
+      - name: Post to Mastodon
+        if: ${{ !inputs.photos_only }}
+        env:
+          MASTODON_INSTANCE_URL: ${{ vars.MASTODON_INSTANCE_URL }}
+          MASTODON_ACCESS_TOKEN: ${{ secrets.MASTODON_ACCESS_TOKEN }}
+        working-directory: scripts
+        run: python safe_run.py post_mastodon.py
+
+      # Last, so a missing photo never stops an article going out; a
+      # failure here turns the run red (GitHub emails you).
+      - name: Check article images
+        working-directory: scripts
+        run: python safe_run.py check_images.py

@@ -1,0 +1,35 @@
+name: Fetch private files
+description: Adds files that are not public (e-books, checkout, photo library, music) to the working copy. They are gitignored and never committed.
+inputs:
+  ssh-key:
+    description: Read-only deploy key of the private repository
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      with:
+        repository: Pritam-Patra/autonomous-money-making-system
+        ref: master
+        ssh-key: ${{ inputs.ssh-key }}
+        persist-credentials: false
+        path: .private
+        sparse-checkout-cone-mode: false
+        sparse-checkout: |
+          /products/books/images.py
+          /products/books/images/
+          /products/books/recipes/
+          /products/meal-plan/fonts/
+          /assets/music/
+          /functions/
+          /site/static/files/
+          /site/static/dl-*/
+          /site/static/books/
+          /site/static/_headers
+          /site/content/books/
+    - shell: bash
+      run: |
+        rm -rf .private/.git
+        cp -R .private/. .
+        rm -rf .private
+        python3 scripts/public_guard.py overlay

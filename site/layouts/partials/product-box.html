@@ -1,0 +1,17 @@
+{{- /* E-book promo under every post: up to 3 featured books, rotating
+  by post so different articles show different books. */ -}}
+{{- $books := where (where site.RegularPages "Section" "books") "Params.featured" true -}}
+{{- $books = where $books "Params.category" "!=" "Bundle" -}}
+{{- with $books }}
+{{- $n := len . -}}
+{{- $start := mod (len $.Title) $n -}}
+<aside class="book-promo">
+  <strong>Healthy Indian recipe e-books &amp; meal plans</strong>
+  <div class="promo-row">
+    {{- range $i := seq 0 2 }}{{ with index $books (mod (add $start $i) $n) }}
+    <a href="{{ .RelPermalink }}"><img src="{{ .Params.cover | absURL }}" alt="{{ .Title }}" loading="lazy"><span>{{ .Title }}</span><em>&#8377;{{ .Params.price }}</em></a>
+    {{- end }}{{ end }}
+  </div>
+  <a class="buy-btn" href="{{ "/books/" | absURL }}">See all e-books</a>
+</aside>
+{{- end }}

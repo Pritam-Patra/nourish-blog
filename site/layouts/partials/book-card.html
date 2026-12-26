@@ -1,0 +1,5 @@
+<article class="book-card">
+  <a href="{{ .RelPermalink }}"><img src="{{ .Params.cover | absURL }}" alt="{{ .Title }}" loading="lazy"></a>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <div class="price">&#8377;{{ .Params.price }}</div>
+</article>

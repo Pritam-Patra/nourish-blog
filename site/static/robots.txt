@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /buy/
+Disallow: /delivered/
+Disallow: /files/
+
+Sitemap: https://autonomous-money-making-system.pages.dev/sitemap.xml

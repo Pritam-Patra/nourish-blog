@@ -1,0 +1,4 @@
+{{- /* Buy link for a book page: a manual payment link (buy_url) if one is
+  set, otherwise the automatic checkout at /buy/<slug>/ (functions/). */ -}}
+{{- $url := .Params.buy_url | default (printf "/buy/%s/" .File.ContentBaseName | absURL) -}}
+<a class="buy-btn" href="{{ $url }}" rel="nofollow">Buy now &middot; &#8377;{{ .Params.price }}</a>

@@ -1,0 +1,54 @@
+# Admin panel for e-books. Saves go to the PRIVATE repository, because PDFs are uploaded here:
+# never point this at the public one. Goes live with the next daily run or "Deploy site".
+backend:
+  name: github
+  repo: Pritam-Patra/autonomous-money-making-system
+  branch: master
+
+media_folder: site/static/books/covers
+public_folder: /books/covers
+
+collections:
+  - name: books
+    label: E-books
+    label_singular: E-book
+    folder: site/content/books
+    create: true
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    summary: "{{title}} - Rs {{price}}"
+    sortable_fields: [weight, title, price]
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Subtitle, name: subtitle, widget: string, required: false, hint: "Short tagline. Separate parts with ' | '" }
+      - { label: Short description (shown on cards and in search results), name: description, widget: text }
+      - { label: Price (Rs), name: price, widget: number, value_type: int, min: 1 }
+      - label: Category
+        name: category
+        widget: select
+        options: [Meal plans, Health goals, Fitness, Diet, Everyday cooking, Family, Regional, Festive, Non-veg, Healthy cooking, Ingredients, "Drinks & sweets", Bundle]
+      - { label: Featured (show under blog posts), name: featured, widget: boolean, default: false }
+      - { label: Sort order (lower shows first), name: weight, widget: number, value_type: int, default: 100 }
+      - { label: Cover image (2:3 portrait, e.g. 600x900), name: cover, widget: image }
+      - label: PDF file(s) buyers download
+        name: files
+        widget: list
+        hint: "Upload the PDF. It stays private: buyers only get a download link after their payment is confirmed."
+        field:
+          label: PDF
+          name: file
+          widget: file
+          media_folder: /site/static/files/uploads
+          public_folder: /files/uploads
+          accept: application/pdf
+      - { label: Number of pages, name: pages, widget: number, value_type: int, required: false }
+      - { label: What's inside (bullet points), name: features, widget: list, required: false }
+      - label: Manual payment link (optional)
+        name: buy_url
+        widget: string
+        required: false
+        default: ""
+        hint: "Leave EMPTY to use automatic checkout. Only fill this if you sell the book through your own Instamojo page."
+      - { label: Hidden (draft), name: draft, widget: boolean, default: false }
+      - { label: Description, name: body, widget: markdown }

@@ -1,0 +1,49 @@
+# Admin panel for blog articles. E-books: /admin/books/ (kept in the private repository).
+# Saving commits to this repository; "Deploy site" then publishes it within minutes.
+backend:
+  name: github
+  repo: Pritam-Patra/nourish-blog
+  branch: master
+
+media_folder: site/static/covers
+public_folder: /covers
+
+collections:
+  - name: posts
+    label: Blog articles
+    label_singular: Article
+    folder: site/content/posts
+    create: true
+    # Same naming as the automatic posts (YYYY-MM-DD-title.md); the
+    # Shorts pipeline reads the date from the filename.
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    extension: md
+    format: frontmatter
+    summary: "{{title}} ({{date}})"
+    sortable_fields: [date, title]
+    media_folder: /site/static/covers
+    public_folder: /covers
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Publish date, name: date, widget: datetime, format: "YYYY-MM-DDTHH:mm:ss[Z]" }
+      - label: Meta description (shown in Google results, about 150 characters)
+        name: description
+        widget: text
+      - label: Tags
+        name: tags
+        widget: list
+        hint: "3-5 specific tags, e.g. moong dal, high protein, breakfast"
+      - { label: Cover image (landscape, about 1200x630), name: cover, widget: image }
+      - { label: Image credit, name: photo_credit, widget: string, required: false, default: "" }
+      - { label: Main search keyword, name: focus_keyword, widget: string, required: false, hint: "Also used for the Amazon link in YouTube Shorts" }
+      - label: This is a recipe (adds recipe details for Google and allows a YouTube Short)
+        name: is_recipe
+        widget: boolean
+        default: false
+      - { label: Prep time (minutes), name: prep_time_minutes, widget: number, value_type: int, required: false }
+      - { label: Cook time (minutes), name: cook_time_minutes, widget: number, value_type: int, required: false }
+      - { label: Servings, name: servings, widget: number, value_type: int, required: false }
+      - { label: Ingredients (one per line), name: ingredients, widget: list, required: false }
+      - { label: Written with AI assistance, name: ai_assisted, widget: boolean, default: false }
+      - { label: Hidden (draft), name: draft, widget: boolean, default: false }
+      - { label: Article, name: body, widget: markdown }

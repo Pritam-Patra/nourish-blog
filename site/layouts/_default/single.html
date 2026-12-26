@@ -1,0 +1,37 @@
+{{ define "main" }}
+<article class="content-narrow">
+  <a class="back-link" href="{{ "/posts/" | absURL }}">&larr; All articles</a>
+  {{ with .Params.cover }}<img class="hero-cover" src="{{ . | absURL }}" alt="{{ $.Title }}">{{ end }}
+  {{ with .Params.photo_credit }}<p class="photo-credit">{{ . }}</p>{{ end }}
+  <h1>{{ .Title }}</h1>
+  <p class="tagline">{{ .Date.Format "January 2, 2006" }}{{ with .Params.references }} · <a href="#references">Backed by {{ len . }} peer-reviewed {{ if eq (len .) 1 }}study{{ else }}studies{{ end }}</a>{{ end }}</p>
+  {{ partial "ads.html" . }}
+  {{/* Articles start with their own "# Title": drop it, the page already has the h1. */}}
+  {{ $content := replaceRE `^\s*<h1[^>]*>[\s\S]*?</h1>` "" .Content 1 }}
+  {{ $strip := partial "ingredient-photos.html" . }}
+  {{ if and $strip (findRE `<h2[^>]*>[^<]*Ingredients[^<]*</h2>` $content 1) }}
+    {{ replaceRE `(<h2[^>]*>[^<]*Ingredients[^<]*</h2>)` (printf "${1}%s" $strip) $content 1 | safeHTML }}
+  {{ else }}
+    {{ $strip | safeHTML }}{{ $content | safeHTML }}
+  {{ end }}
+  {{ partial "references.html" . }}
+  {{ partial "product-box.html" . }}
+  {{ partial "ads.html" . }}
+
+  {{ with .Params.tags }}
+  <div class="tag-list">
+    {{ range . }}<a class="tag-pill" href="{{ "/tags/" | absURL }}{{ . | urlize }}/">#{{ . | title | replaceRE "[ -]" "" }}</a>{{ end }}
+  </div>
+  {{ end }}
+
+  {{ partial "disclosure.html" . }}
+
+  {{ $related := first 3 ((where .Site.RegularPages "Section" "posts").Related .) }}
+  {{ with $related }}
+  <h2>Related Articles</h2>
+  <div class="post-grid post-list related">
+    {{ range . }}{{ partial "post-card.html" . }}{{ end }}
+  </div>
+  {{ end }}
+</article>
+{{ end }}

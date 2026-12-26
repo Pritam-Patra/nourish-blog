@@ -1,0 +1,5 @@
+{{- /* Photo strip of an article's ingredients (front matter
+     ingredient_photos, filled in by scripts/backfill_photos.py). */ -}}
+{{- with .Params.ingredient_photos -}}
+<div class="ing-strip">{{ range . }}{{ $label := index hugo.Data.ingredients . | default (. | humanize) }}<figure><img src="{{ printf "/ingredients/%s.jpg" . | absURL }}" alt="{{ $label }}" loading="lazy" width="120" height="120"><figcaption>{{ $label }}</figcaption></figure>{{ end }}</div>
+{{- end -}}

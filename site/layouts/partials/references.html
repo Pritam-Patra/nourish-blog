@@ -1,0 +1,13 @@
+{{- /* Peer-reviewed sources an article cites (front matter "references",
+     filled by scripts/orchestrator.py from Europe PMC). */ -}}
+{{- with .Params.references -}}
+<section class="references">
+  <h2 id="references">References</h2>
+  <ol>
+  {{- range . }}
+    <li id="ref-{{ .n }}">{{ .authors }} ({{ .year }}). {{ .title }}. <em>{{ .journal }}</em>. <a href="{{ .url }}" rel="noopener nofollow" target="_blank">{{ if .doi }}doi:{{ .doi }}{{ else }}View study{{ end }}</a>{{ with .kind }}{{ if ne . "study" }} <span class="ref-kind">{{ . }}</span>{{ end }}{{ end }}</li>
+  {{- end }}
+  </ol>
+  <p class="ref-note">Health information on this page is based on the studies above and is general information, not medical advice. See our <a href="{{ "/editorial-policy/" | relURL }}">editorial and research policy</a>.</p>
+</section>
+{{- end -}}

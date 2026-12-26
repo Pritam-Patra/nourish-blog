@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{ $posts := (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}
+<div class="page-head"><h1>Latest recipes &amp; guides</h1></div>
+<div class="post-grid post-list home-list">
+  {{ range first 12 $posts }}{{ partial "post-card.html" . }}{{ end }}
+</div>
+{{ if gt (len $posts) 12 }}<p class="more-link"><a class="btn-outline" href="{{ "/posts/" | absURL }}">See all {{ len $posts }} articles &rarr;</a></p>{{ end }}
+{{ end }}

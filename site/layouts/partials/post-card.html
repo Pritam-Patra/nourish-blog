@@ -1,0 +1,9 @@
+<article class="post-card">
+  <a class="post-card-img" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ (.Params.cover | default "/covers/default.png") | absURL }}" alt="" loading="lazy" width="600" height="314"></a>
+  <div class="post-card-body">
+    {{ with .Params.tags }}<div class="post-card-tag">{{ index . 0 }}</div>{{ end }}
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p class="post-card-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>{{ with .Params.references }} &middot; {{ len . }} {{ if eq (len .) 1 }}study{{ else }}studies{{ end }}{{ end }}</p>
+    {{ with .Description }}<p class="post-card-desc">{{ . }}</p>{{ end }}
+  </div>
+</article>

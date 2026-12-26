@@ -1,0 +1,27 @@
+{{ define "main" }}
+{{- /* Landing page for the YouTube channel's profile link. Shorts can't
+       carry clickable links, so viewers tap the channel's link and land
+       here: newest Short's recipe first. Data: site/data/shorts.json,
+       written by scripts/generate_short.py (newest first). */ -}}
+{{ $posts := where site.RegularPages "Section" "posts" }}
+<div class="page-head">
+  <h1>{{ .Title }}</h1>
+  <p class="tagline">Just watched one of our Shorts? The newest one is at the top. Tap it for the full recipe.</p>
+</div>
+<div class="post-grid post-list">
+  {{- $shown := 0 }}
+  {{- range site.Data.shorts }}
+    {{- $stem := .stem }}
+    {{- range first 1 (where $posts "File.ContentBaseName" $stem) }}
+      {{- if not .Draft }}
+        {{- if eq $shown 0 }}<p class="post-card-tag" style="grid-column:1/-1;margin:0">Latest video</p>{{ end }}
+        {{- partial "post-card.html" . }}
+        {{- $shown = add $shown 1 }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+  {{- if eq $shown 0 }}
+    {{- range first 30 (where $posts "Params.is_recipe" true).ByDate.Reverse }}{{ partial "post-card.html" . }}{{ end }}
+  {{- end }}
+</div>
+{{ end }}

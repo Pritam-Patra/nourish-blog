@@ -1,0 +1,20 @@
+{{ define "main" }}
+<article class="content-narrow book-page">
+  <a class="back-link" href="{{ "/books/" | absURL }}">&larr; All e-books</a>
+  <div class="book-hero">
+    <img src="{{ .Params.cover | absURL }}" alt="{{ .Title }}">
+    <div>
+      <div class="post-card-tag">{{ .Params.category }}</div>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.subtitle }}<p class="tagline">{{ replace . " | " " &middot; " | safeHTML }}</p>{{ end }}
+      <div class="price big">&#8377;{{ .Params.price }}</div>
+      {{ partial "book-buy.html" . }}
+      <p class="small">Instant PDF download after payment. <a href="{{ "/refund-policy/" | absURL }}">Refund policy</a></p>
+      {{ with .Params.features }}<ul class="features">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+    </div>
+  </div>
+  {{ .Content }}
+  {{ partial "book-buy.html" . }}
+  <p class="small">General healthy-eating guidance, not medical advice. For personal use only.</p>
+</article>
+{{ end }}

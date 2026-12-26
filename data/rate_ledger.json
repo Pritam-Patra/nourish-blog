@@ -1,0 +1,1870 @@
+{
+  "2026-11-02": {
+    "calls": [
+      {
+        "input_tokens": 311,
+        "model": "openai/gpt-oss-120b",
+        "note": "anthropic enterprise ai spending tools (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-02T18:32:01.981115+00:00"
+      },
+      {
+        "input_tokens": 310,
+        "model": "openai/gpt-oss-120b",
+        "note": "try not to laugh challenge (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-02T18:32:06.575249+00:00"
+      },
+      {
+        "input_tokens": 313,
+        "model": "openai/gpt-oss-120b",
+        "note": "oppo coloros 17 ai tools (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-02T18:47:28.841818+00:00"
+      },
+      {
+        "input_tokens": 312,
+        "model": "openai/gpt-oss-120b",
+        "note": "how to save money on car repairs (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-02T18:47:33.520329+00:00"
+      },
+      {
+        "input_tokens": 313,
+        "model": "openai/gpt-oss-120b",
+        "note": "oppo coloros 17 ai tools (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-02T18:51:31.150136+00:00"
+      },
+      {
+        "input_tokens": 312,
+        "model": "openai/gpt-oss-120b",
+        "note": "how to use chatgpt effectively (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-02T18:51:35.758204+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 14159
+  },
+  "2026-11-03": {
+    "calls": [
+      {
+        "input_tokens": 312,
+        "model": "openai/gpt-oss-120b",
+        "note": "goldman sachs ai tools ban (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-03T04:23:33.305077+00:00"
+      },
+      {
+        "input_tokens": 311,
+        "model": "openai/gpt-oss-120b",
+        "note": "free ai tools for content creation (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-03T04:23:37.832614+00:00"
+      },
+      {
+        "input_tokens": 308,
+        "model": "openai/gpt-oss-120b",
+        "note": "healthy cooking tools (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-03T04:42:11.654616+00:00"
+      },
+      {
+        "input_tokens": 311,
+        "model": "openai/gpt-oss-120b",
+        "note": "best productivity apps 2025 (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-03T04:42:16.087702+00:00"
+      },
+      {
+        "input_tokens": 308,
+        "model": "openai/gpt-oss-120b",
+        "note": "ai image enhancer (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-03T04:51:47.977506+00:00"
+      },
+      {
+        "input_tokens": 310,
+        "model": "openai/gpt-oss-120b",
+        "note": "make money with ai tools (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-03T04:51:52.536846+00:00"
+      },
+      {
+        "input_tokens": 405,
+        "model": "openai/gpt-oss-120b",
+        "note": "goldman sachs banned bankers and traders from using ai tools like claude code (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-03T05:19:52.025402+00:00"
+      },
+      {
+        "input_tokens": 392,
+        "model": "openai/gpt-oss-120b",
+        "note": "ai video generator (primary)",
+        "output_tokens": 2048,
+        "ts": "2026-11-03T05:19:56.672061+00:00"
+      }
+    ],
+    "requests": 8,
+    "tokens": 19041
+  },
+  "2026-11-04": {
+    "calls": [
+      {
+        "input_tokens": 791,
+        "model": "openai/gpt-oss-120b",
+        "note": "Viral Recipes Come & Go\u2014Here Are The Ones We're Still Actually Making (primary)",
+        "output_tokens": 2467,
+        "ts": "2026-11-04T07:52:07.782798+00:00"
+      },
+      {
+        "input_tokens": 791,
+        "model": "openai/gpt-oss-120b",
+        "note": "29 Viral Recipes That Have Lasted Years Because People Say They're Actually That Good (primary)",
+        "output_tokens": 2560,
+        "ts": "2026-11-04T07:52:16.293112+00:00"
+      },
+      {
+        "input_tokens": 1151,
+        "model": "openai/gpt-oss-120b",
+        "note": "The Viral 4-Ingredient Pasta Recipe We Can\u2019t Stop Making (primary)",
+        "output_tokens": 1857,
+        "ts": "2026-11-04T08:09:16.028254+00:00"
+      },
+      {
+        "input_tokens": 1158,
+        "model": "openai/gpt-oss-120b",
+        "note": "Broth bowls are going viral this autumn, and they're the formula for the ultimate one-bowl meal (primary)",
+        "output_tokens": 2433,
+        "ts": "2026-11-04T08:09:32.843424+00:00"
+      },
+      {
+        "input_tokens": 1158,
+        "model": "openai/gpt-oss-20b",
+        "note": "Broth bowls are going viral this autumn, and they're the formula for the ultimate one-bowl meal (fallback)",
+        "output_tokens": 2990,
+        "ts": "2026-11-04T08:09:36.624141+00:00"
+      }
+    ],
+    "requests": 5,
+    "tokens": 17356
+  },
+  "2026-11-06": {
+    "calls": [
+      {
+        "input_tokens": 1153,
+        "model": "openai/gpt-oss-120b",
+        "note": "Tini Younger shares viral mac and cheese recipe from new cookbook - ABC News (primary)",
+        "output_tokens": 2083,
+        "ts": "2026-11-06T13:22:11.093758+00:00"
+      },
+      {
+        "input_tokens": 1156,
+        "model": "openai/gpt-oss-120b",
+        "note": "Thomas Keller\u2019s Viral Zucchini Recipe Is Still the Best Way to Cook Summer Squash (primary)",
+        "output_tokens": 1873,
+        "ts": "2026-11-06T13:24:56.502957+00:00"
+      },
+      {
+        "input_tokens": 1155,
+        "model": "openai/gpt-oss-120b",
+        "note": "Ocean Spray Launches $25 Chocolate-Covered Cranberry Sauce Inspired by Viral Recipe (primary)",
+        "output_tokens": 1994,
+        "ts": "2026-11-06T13:32:36.286521+00:00"
+      },
+      {
+        "input_tokens": 1159,
+        "model": "openai/gpt-oss-120b",
+        "note": "14 Viral Recipes That Feel Illegal Because Of How Easy They Are And Should Definitely Be On Your List To Try (primary)",
+        "output_tokens": 3584,
+        "ts": "2026-11-06T23:27:12.688013+00:00"
+      },
+      {
+        "input_tokens": 1159,
+        "model": "openai/gpt-oss-20b",
+        "note": "14 Viral Recipes That Feel Illegal Because Of How Easy They Are And Should Definitely Be On Your List To Try (fallback)",
+        "output_tokens": 3038,
+        "ts": "2026-11-06T23:27:16.459730+00:00"
+      }
+    ],
+    "requests": 5,
+    "tokens": 18354
+  },
+  "2026-11-07": {
+    "calls": [
+      {
+        "input_tokens": 1159,
+        "model": "openai/gpt-oss-120b",
+        "note": "14 Viral Recipes That Feel Illegal Because Of How Easy They Are And Should Definitely Be On Your List To Try (primary)",
+        "output_tokens": 3336,
+        "ts": "2026-11-07T22:15:02.189729+00:00"
+      },
+      {
+        "input_tokens": 1159,
+        "model": "openai/gpt-oss-20b",
+        "note": "14 Viral Recipes That Feel Illegal Because Of How Easy They Are And Should Definitely Be On Your List To Try (fallback)",
+        "output_tokens": 3584,
+        "ts": "2026-11-07T22:15:06.181625+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 9238
+  },
+  "2026-11-08": {
+    "calls": [
+      {
+        "input_tokens": 1159,
+        "model": "openai/gpt-oss-120b",
+        "note": "14 Viral Recipes That Feel Illegal Because Of How Easy They Are And Should Definitely Be On Your List To Try (primary)",
+        "output_tokens": 3584,
+        "ts": "2026-11-08T07:39:02.995232+00:00"
+      },
+      {
+        "input_tokens": 1159,
+        "model": "openai/gpt-oss-20b",
+        "note": "14 Viral Recipes That Feel Illegal Because Of How Easy They Are And Should Definitely Be On Your List To Try (fallback)",
+        "output_tokens": 3584,
+        "ts": "2026-11-08T07:39:06.965091+00:00"
+      },
+      {
+        "input_tokens": 1149,
+        "model": "openai/gpt-oss-120b",
+        "note": "Expert Tips for Maintaining an Anti-Inflammatory Diet (primary)",
+        "output_tokens": 2585,
+        "ts": "2026-11-08T07:39:12.686280+00:00"
+      },
+      {
+        "input_tokens": 1145,
+        "model": "openai/gpt-oss-120b",
+        "note": "America\u2019s Protein Obsession, Explained (primary)",
+        "output_tokens": 2623,
+        "ts": "2026-11-08T07:47:38.418461+00:00"
+      }
+    ],
+    "requests": 4,
+    "tokens": 16988
+  },
+  "2026-11-09": {
+    "calls": [
+      {
+        "input_tokens": 1166,
+        "model": "openai/gpt-oss-120b",
+        "note": "'Viral Olympic shooter Yusuf Dike\u00e7's recipe for success ahead of LA28: \"A sound mind is found in a sound body\" (primary)",
+        "output_tokens": 2866,
+        "ts": "2026-11-09T05:24:58.395772+00:00"
+      }
+    ],
+    "requests": 1,
+    "tokens": 4032
+  },
+  "2026-11-10": {
+    "calls": [
+      {
+        "input_tokens": 1153,
+        "model": "openai/gpt-oss-120b",
+        "note": "8 TikTok Viral Cottage Cheese Recipes That Make It Easy To Get More Protein (primary)",
+        "output_tokens": 2209,
+        "ts": "2026-11-10T01:44:54.743018+00:00"
+      }
+    ],
+    "requests": 1,
+    "tokens": 3362
+  },
+  "2026-11-11": {
+    "calls": [
+      {
+        "input_tokens": 1151,
+        "model": "openai/gpt-oss-120b",
+        "note": "Glow Recipe Launches Their Viral Eye Masks And Enters Ulta (primary)",
+        "output_tokens": 2099,
+        "ts": "2026-11-10T23:39:39.506303+00:00"
+      }
+    ],
+    "requests": 1,
+    "tokens": 3250
+  },
+  "2026-11-12": {
+    "calls": [
+      {
+        "input_tokens": 1156,
+        "model": "openai/gpt-oss-120b",
+        "note": "Sip Happens! TikTok's Viral Drinks Get Their Own Recipe Book, and We're Obsessed (primary)",
+        "output_tokens": 2092,
+        "ts": "2026-11-12T00:57:29.266952+00:00"
+      },
+      {
+        "input_tokens": 1163,
+        "model": "openai/gpt-oss-120b",
+        "note": "20 Years After His No-Knead Bread Recipe Went Viral, Jim Lahey is Still Sharing the Love of Loaf Making (primary)",
+        "output_tokens": 2213,
+        "ts": "2026-11-12T07:51:00.506137+00:00"
+      },
+      {
+        "input_tokens": 1267,
+        "model": "openai/gpt-oss-120b",
+        "note": "Glow Recipe\u2019s Viral Twist-to-Slice Eye Patches Finally Have a Launch Date (primary)",
+        "output_tokens": 165,
+        "ts": "2026-11-12T09:23:11.747812+00:00"
+      },
+      {
+        "input_tokens": 1267,
+        "model": "openai/gpt-oss-20b",
+        "note": "Glow Recipe\u2019s Viral Twist-to-Slice Eye Patches Finally Have a Launch Date (fallback)",
+        "output_tokens": 2800,
+        "ts": "2026-11-12T09:23:14.990950+00:00"
+      },
+      {
+        "input_tokens": 1265,
+        "model": "openai/gpt-oss-120b",
+        "note": "North Kingstown nutrition nonprofit expands food-aid production facility despite funding cuts (primary)",
+        "output_tokens": 2701,
+        "ts": "2026-11-12T09:23:20.870461+00:00"
+      }
+    ],
+    "requests": 5,
+    "tokens": 16089
+  },
+  "2026-11-13": {
+    "calls": [
+      {
+        "input_tokens": 1261,
+        "model": "openai/gpt-oss-120b",
+        "note": "Major report urges national nutrition standards for Australian childcare centers (primary)",
+        "output_tokens": 2930,
+        "ts": "2026-11-12T23:49:17.407198+00:00"
+      },
+      {
+        "input_tokens": 1185,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: understanding-america-s-protein-obsession",
+        "output_tokens": 400,
+        "ts": "2026-11-13T14:53:52.174913+00:00"
+      },
+      {
+        "input_tokens": 1275,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: tiktok-viral-drinks-recipes-you-can-make-at-home",
+        "output_tokens": 668,
+        "ts": "2026-11-13T14:56:49.363846+00:00"
+      },
+      {
+        "input_tokens": 1275,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: tiktok-viral-drinks-recipes-you-can-make-at-home",
+        "output_tokens": 645,
+        "ts": "2026-11-13T15:03:28.203446+00:00"
+      },
+      {
+        "input_tokens": 1213,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: north-kingstown-nutrition-nonprofit-expands-despite-funding-cuts",
+        "output_tokens": 607,
+        "ts": "2026-11-13T15:42:29.395142+00:00"
+      },
+      {
+        "input_tokens": 1277,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: no-knead-bread-recipe-20-years-later",
+        "output_tokens": 614,
+        "ts": "2026-11-13T15:55:21.668202+00:00"
+      },
+      {
+        "input_tokens": 1224,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: national-nutrition-standards-for-australian-childcare",
+        "output_tokens": 773,
+        "ts": "2026-11-13T16:14:05.466276+00:00"
+      }
+    ],
+    "requests": 7,
+    "tokens": 15347
+  },
+  "2026-11-14": {
+    "calls": [
+      {
+        "input_tokens": 1261,
+        "model": "openai/gpt-oss-120b",
+        "note": "More Nutrition Protein Bars launch at The Vitamin Shoppe (primary)",
+        "output_tokens": 2044,
+        "ts": "2026-11-13T23:48:46.415047+00:00"
+      },
+      {
+        "input_tokens": 1161,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: more-nutrition-protein-bars-arrive-at-the-vitamin-shoppe",
+        "output_tokens": 618,
+        "ts": "2026-11-14T00:24:46.073441+00:00"
+      },
+      {
+        "input_tokens": 1291,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: glow-recipe-eye-mask-ulta-launch",
+        "output_tokens": 1349,
+        "ts": "2026-11-14T06:29:46.271099+00:00"
+      },
+      {
+        "input_tokens": 1381,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: 8-cottage-cheese-recipes-for-more-protein",
+        "output_tokens": 1500,
+        "ts": "2026-11-14T07:12:29.031966+00:00"
+      },
+      {
+        "input_tokens": 1381,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: 8-cottage-cheese-recipes-for-more-protein",
+        "output_tokens": 1711,
+        "ts": "2026-11-14T07:18:05.357771+00:00"
+      },
+      {
+        "input_tokens": 1407,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: yusuf-dikec-diet-balancing-mind-and-body-for-la28",
+        "output_tokens": 1372,
+        "ts": "2026-11-14T07:51:18.155888+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 16476
+  },
+  "2026-11-15": {
+    "calls": [
+      {
+        "input_tokens": 1269,
+        "model": "openai/gpt-oss-120b",
+        "note": "We Tried 7 Celebrity Pasta Recipes\u2014Here\u2019s the 1 Dish We\u2019ll Make Forever (primary)",
+        "output_tokens": 2399,
+        "ts": "2026-11-14T22:42:16.378358+00:00"
+      },
+      {
+        "input_tokens": 1443,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: celebrity-pasta-recipe-well-make-forever",
+        "output_tokens": 1387,
+        "ts": "2026-11-14T23:14:26.368106+00:00"
+      },
+      {
+        "input_tokens": 1363,
+        "model": "openai/gpt-oss-120b",
+        "note": "Moong dal chilla recipe (savory lentil crepes) (primary)",
+        "output_tokens": 2088,
+        "ts": "2026-11-15T03:48:59.267641+00:00"
+      },
+      {
+        "input_tokens": 1356,
+        "model": "openai/gpt-oss-120b",
+        "note": "Sheet pan chicken and vegetables recipe (primary)",
+        "output_tokens": 2358,
+        "ts": "2026-11-15T03:49:10.136761+00:00"
+      },
+      {
+        "input_tokens": 1358,
+        "model": "openai/gpt-oss-120b",
+        "note": "Palak paneer recipe with less oil (primary)",
+        "output_tokens": 2076,
+        "ts": "2026-11-15T03:49:15.278874+00:00"
+      }
+    ],
+    "requests": 5,
+    "tokens": 17097
+  },
+  "2026-11-16": {
+    "calls": [
+      {
+        "input_tokens": 1357,
+        "model": "openai/gpt-oss-120b",
+        "note": "Overnight oats with chia seeds recipe (primary)",
+        "output_tokens": 2002,
+        "ts": "2026-11-15T23:06:20.509583+00:00"
+      },
+      {
+        "input_tokens": 1474,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: overnight-oats-with-chia-seeds",
+        "output_tokens": 1820,
+        "ts": "2026-11-15T23:27:54.419851+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 6653
+  },
+  "2026-11-17": {
+    "calls": [
+      {
+        "input_tokens": 1358,
+        "model": "openai/gpt-oss-120b",
+        "note": "Masoor dal tadka recipe for beginners (primary)",
+        "output_tokens": 2211,
+        "ts": "2026-11-17T02:00:48.984247+00:00"
+      },
+      {
+        "input_tokens": 1578,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: masoor-dal-tadka-for-beginners",
+        "output_tokens": 998,
+        "ts": "2026-11-17T02:34:21.878506+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 6145
+  },
+  "2026-11-18": {
+    "calls": [
+      {
+        "input_tokens": 1356,
+        "model": "openai/gpt-oss-120b",
+        "note": "One-pot lentil soup recipe (primary)",
+        "output_tokens": 1954,
+        "ts": "2026-11-18T01:13:22.125888+00:00"
+      },
+      {
+        "input_tokens": 1533,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: one-pot-lentil-soup-simple-hearty-recipe",
+        "output_tokens": 1362,
+        "ts": "2026-11-18T01:45:08.420089+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 6205
+  },
+  "2026-11-19": {
+    "calls": [
+      {
+        "input_tokens": 1362,
+        "model": "openai/gpt-oss-120b",
+        "note": "Most viral recipes of the past 20 years, revisited (primary)",
+        "output_tokens": 2652,
+        "ts": "2026-11-19T00:41:53.117507+00:00"
+      },
+      {
+        "input_tokens": 1563,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: less-oil-palak-paneer-light-indian-spinach-curry",
+        "output_tokens": 1458,
+        "ts": "2026-11-19T01:20:18.571447+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 7035
+  },
+  "2026-11-20": {
+    "calls": [
+      {
+        "input_tokens": 1359,
+        "model": "openai/gpt-oss-120b",
+        "note": "Vegetable poha recipe for a quick breakfast (primary)",
+        "output_tokens": 1867,
+        "ts": "2026-11-20T00:51:54.744063+00:00"
+      },
+      {
+        "input_tokens": 1540,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: quick-vegetable-poha-for-a-healthy-breakfast",
+        "output_tokens": 2129,
+        "ts": "2026-11-20T01:23:37.870774+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 6895
+  },
+  "2026-11-21": {
+    "calls": [
+      {
+        "input_tokens": 1359,
+        "model": "openai/gpt-oss-120b",
+        "note": "Baked salmon with lemon in 20 minutes (primary)",
+        "output_tokens": 2002,
+        "ts": "2026-11-21T00:09:11.825931+00:00"
+      },
+      {
+        "input_tokens": 1517,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: baked-salmon-with-lemon-in-20-minutes",
+        "output_tokens": 1047,
+        "ts": "2026-11-21T00:54:56.149547+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 5925
+  },
+  "2026-11-22": {
+    "calls": [
+      {
+        "input_tokens": 1357,
+        "model": "openai/gpt-oss-120b",
+        "note": "Rava upma recipe with vegetables (primary)",
+        "output_tokens": 2087,
+        "ts": "2026-11-21T23:33:35.079851+00:00"
+      },
+      {
+        "input_tokens": 1560,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: vegetable-rava-upma-recipe",
+        "output_tokens": 1628,
+        "ts": "2026-11-21T23:52:50.761972+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 6632
+  },
+  "2026-11-23": {
+    "calls": [
+      {
+        "input_tokens": 1357,
+        "model": "openai/gpt-oss-120b",
+        "note": "No-cook chickpea salad recipe (primary)",
+        "output_tokens": 1999,
+        "ts": "2026-11-22T23:46:31.041952+00:00"
+      },
+      {
+        "input_tokens": 1613,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: no-cook-chickpea-salad-fresh-protein-rich-meal",
+        "output_tokens": 1269,
+        "ts": "2026-11-23T00:24:38.528935+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 6238
+  },
+  "2026-11-24": {
+    "calls": [
+      {
+        "input_tokens": 1359,
+        "model": "openai/gpt-oss-120b",
+        "note": "Chana masala recipe from canned chickpeas (primary)",
+        "output_tokens": 2317,
+        "ts": "2026-11-24T04:03:28.422795+00:00"
+      },
+      {
+        "input_tokens": 1676,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: canned-chickpeas-chana-masala-recipe",
+        "output_tokens": 985,
+        "ts": "2026-11-24T04:22:24.770480+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 6337
+  },
+  "2026-11-25": {
+    "calls": [
+      {
+        "input_tokens": 1359,
+        "model": "openai/gpt-oss-120b",
+        "note": "Vegetable stir fry with a simple homemade sauce (primary)",
+        "output_tokens": 2030,
+        "ts": "2026-11-25T02:45:26.675827+00:00"
+      },
+      {
+        "input_tokens": 1618,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: easy-vegetable-stir-fry-with-homemade-sauce",
+        "output_tokens": 1449,
+        "ts": "2026-11-25T03:07:03.650877+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 6456
+  },
+  "2026-11-26": {
+    "calls": [
+      {
+        "input_tokens": 1361,
+        "model": "openai/gpt-oss-120b",
+        "note": "Besan chilla recipe (chickpea flour pancakes) (primary)",
+        "output_tokens": 2831,
+        "ts": "2026-11-26T01:55:51.150518+00:00"
+      },
+      {
+        "input_tokens": 1665,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: besan-chilla-recipe-simple-chickpea-flour-pancakes",
+        "output_tokens": 1244,
+        "ts": "2026-11-26T02:20:45.223230+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 7101
+  },
+  "2026-11-27": {
+    "calls": [
+      {
+        "input_tokens": 1356,
+        "model": "openai/gpt-oss-120b",
+        "note": "Low sugar homemade granola recipe (primary)",
+        "output_tokens": 1764,
+        "ts": "2026-11-27T01:54:13.597034+00:00"
+      },
+      {
+        "input_tokens": 1590,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: low-sugar-granola-recipe-for-a-healthy-breakfast",
+        "output_tokens": 2115,
+        "ts": "2026-11-27T02:20:56.922497+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 6825
+  },
+  "2026-11-28": {
+    "calls": [
+      {
+        "input_tokens": 1362,
+        "model": "openai/gpt-oss-120b",
+        "note": "Lauki sabzi recipe (bottle gourd curry) (primary)",
+        "output_tokens": 1885,
+        "ts": "2026-11-28T01:36:57.883157+00:00"
+      },
+      {
+        "input_tokens": 1666,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: lauki-sabzi-recipe-simple-bottle-gourd-curry",
+        "output_tokens": 1334,
+        "ts": "2026-11-28T02:05:43.504980+00:00"
+      },
+      {
+        "input_tokens": 1977,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: moong-dal-chilla-simple-savory-lentil-crepes",
+        "output_tokens": 1962,
+        "ts": "2026-11-28T11:26:32.248028+00:00"
+      }
+    ],
+    "requests": 3,
+    "tokens": 10186
+  },
+  "2026-11-29": {
+    "calls": [
+      {
+        "input_tokens": 256,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Black bean tacos recipe",
+        "output_tokens": 473,
+        "ts": "2026-11-28T23:55:30.314730+00:00"
+      },
+      {
+        "input_tokens": 2180,
+        "model": "openai/gpt-oss-120b",
+        "note": "Black bean tacos recipe (primary)",
+        "output_tokens": 1947,
+        "ts": "2026-11-28T23:55:43.634008+00:00"
+      },
+      {
+        "input_tokens": 264,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: 4-Ingredient Pasta: Simple, Tasty, and Healthy",
+        "output_tokens": 538,
+        "ts": "2026-11-28T23:55:49.548075+00:00"
+      },
+      {
+        "input_tokens": 2948,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: 4-Ingredient Pasta: Simple, Tasty, and Healthy",
+        "output_tokens": 442,
+        "ts": "2026-11-28T23:55:59.656628+00:00"
+      },
+      {
+        "input_tokens": 2009,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: black-bean-tacos-recipe",
+        "output_tokens": 1876,
+        "ts": "2026-11-29T00:46:20.723499+00:00"
+      }
+    ],
+    "requests": 5,
+    "tokens": 12933
+  },
+  "2026-11-30": {
+    "calls": [
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Rajma masala recipe in a pressure cooker",
+        "output_tokens": 528,
+        "ts": "2026-11-30T00:41:41.473851+00:00"
+      },
+      {
+        "input_tokens": 1830,
+        "model": "openai/gpt-oss-120b",
+        "note": "Rajma masala recipe in a pressure cooker (primary)",
+        "output_tokens": 1871,
+        "ts": "2026-11-30T00:41:47.673866+00:00"
+      },
+      {
+        "input_tokens": 496,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Rajma masala recipe in a pressure cooker",
+        "output_tokens": 242,
+        "ts": "2026-11-30T00:41:48.344460+00:00"
+      },
+      {
+        "input_tokens": 264,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Broth Bowl Recipes: One\u2011Bowl Meals for Autumn",
+        "output_tokens": 421,
+        "ts": "2026-11-30T00:41:57.570286+00:00"
+      },
+      {
+        "input_tokens": 3032,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Broth Bowl Recipes: One\u2011Bowl Meals for Autumn",
+        "output_tokens": 728,
+        "ts": "2026-11-30T00:42:09.770874+00:00"
+      },
+      {
+        "input_tokens": 2007,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: pressure-cooker-rajma-masala-recipe",
+        "output_tokens": 3344,
+        "ts": "2026-11-30T01:30:41.540036+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 15024
+  },
+  "2026-12-01": {
+    "calls": [
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Aloo gobi recipe without deep frying",
+        "output_tokens": 386,
+        "ts": "2026-12-01T08:42:48.585187+00:00"
+      },
+      {
+        "input_tokens": 1358,
+        "model": "openai/gpt-oss-120b",
+        "note": "Aloo gobi recipe without deep frying (primary)",
+        "output_tokens": 3105,
+        "ts": "2026-12-01T08:43:26.536283+00:00"
+      },
+      {
+        "input_tokens": 262,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Anti-Inflammatory Diet Tips for Everyday Cooking",
+        "output_tokens": 450,
+        "ts": "2026-12-01T08:43:35.782741+00:00"
+      },
+      {
+        "input_tokens": 1954,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: aloo-gobi-without-deep-frying",
+        "output_tokens": 1362,
+        "ts": "2026-12-01T09:01:31.596387+00:00"
+      }
+    ],
+    "requests": 4,
+    "tokens": 9137
+  },
+  "2026-12-02": {
+    "calls": [
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Jeera rice recipe that stays fluffy",
+        "output_tokens": 531,
+        "ts": "2026-12-02T15:17:11.840627+00:00"
+      },
+      {
+        "input_tokens": 2711,
+        "model": "openai/gpt-oss-120b",
+        "note": "Jeera rice recipe that stays fluffy (primary)",
+        "output_tokens": 2120,
+        "ts": "2026-12-02T15:17:47.425401+00:00"
+      },
+      {
+        "input_tokens": 1485,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Jeera rice recipe that stays fluffy",
+        "output_tokens": 890,
+        "ts": "2026-12-02T15:17:49.600224+00:00"
+      },
+      {
+        "input_tokens": 262,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Anti-Inflammatory Diet Tips for Everyday Cooking",
+        "output_tokens": 382,
+        "ts": "2026-12-02T15:18:02.189799+00:00"
+      },
+      {
+        "input_tokens": 3113,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Anti-Inflammatory Diet Tips for Everyday Cooking",
+        "output_tokens": 439,
+        "ts": "2026-12-02T15:18:50.831661+00:00"
+      },
+      {
+        "input_tokens": 2087,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: fluffy-jeera-rice-simple-cumin-rice-recipe",
+        "output_tokens": 2568,
+        "ts": "2026-12-02T15:56:14.115926+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 16847
+  },
+  "2026-12-04": {
+    "calls": [
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: 3-ingredient banana oat pancakes recipe",
+        "output_tokens": 487,
+        "ts": "2026-12-03T19:54:26.440203+00:00"
+      },
+      {
+        "input_tokens": 2679,
+        "model": "openai/gpt-oss-120b",
+        "note": "3-ingredient banana oat pancakes recipe (primary)",
+        "output_tokens": 1942,
+        "ts": "2026-12-03T19:54:34.324619+00:00"
+      },
+      {
+        "input_tokens": 1351,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: 3-ingredient banana oat pancakes recipe",
+        "output_tokens": 266,
+        "ts": "2026-12-03T19:54:35.202435+00:00"
+      },
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: 8 Cottage Cheese Recipes for More Protein",
+        "output_tokens": 502,
+        "ts": "2026-12-03T19:54:42.083878+00:00"
+      },
+      {
+        "input_tokens": 1977,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: 3-ingredient-banana-oat-pancakes",
+        "output_tokens": 1684,
+        "ts": "2026-12-03T20:15:27.699667+00:00"
+      }
+    ],
+    "requests": 5,
+    "tokens": 11406
+  },
+  "2026-12-05": {
+    "calls": [
+      {
+        "input_tokens": 262,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Homemade paneer from milk and lemon juice",
+        "output_tokens": 595,
+        "ts": "2026-12-05T01:16:49.821980+00:00"
+      },
+      {
+        "input_tokens": 2684,
+        "model": "openai/gpt-oss-120b",
+        "note": "Homemade paneer from milk and lemon juice (primary)",
+        "output_tokens": 2145,
+        "ts": "2026-12-05T01:16:58.875089+00:00"
+      },
+      {
+        "input_tokens": 1470,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Homemade paneer from milk and lemon juice",
+        "output_tokens": 848,
+        "ts": "2026-12-05T01:17:01.080861+00:00"
+      },
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: 8 Cottage Cheese Recipes for More Protein",
+        "output_tokens": 496,
+        "ts": "2026-12-05T01:17:09.828750+00:00"
+      },
+      {
+        "input_tokens": 2891,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: 8 Cottage Cheese Recipes for More Protein",
+        "output_tokens": 606,
+        "ts": "2026-12-05T01:17:25.209010+00:00"
+      },
+      {
+        "input_tokens": 2017,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: homemade-paneer-from-milk-and-lemon-juice",
+        "output_tokens": 2612,
+        "ts": "2026-12-05T01:58:11.573928+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 16885
+  },
+  "2026-12-06": {
+    "calls": [
+      {
+        "input_tokens": 262,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Crusty no-knead bread at home",
+        "output_tokens": 470,
+        "ts": "2026-12-06T00:29:42.695896+00:00"
+      },
+      {
+        "input_tokens": 2635,
+        "model": "openai/gpt-oss-120b",
+        "note": "Crusty no-knead bread at home (primary)",
+        "output_tokens": 2455,
+        "ts": "2026-12-06T00:29:50.795242+00:00"
+      },
+      {
+        "input_tokens": 1286,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Crusty no-knead bread at home",
+        "output_tokens": 195,
+        "ts": "2026-12-06T00:29:51.480843+00:00"
+      },
+      {
+        "input_tokens": 265,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Less\u2011Oil Palak Paneer \u2013 Light Indian Spinach Curry",
+        "output_tokens": 370,
+        "ts": "2026-12-06T00:30:03.701349+00:00"
+      },
+      {
+        "input_tokens": 2025,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: no-knead-crusty-bread-made-at-home",
+        "output_tokens": 3584,
+        "ts": "2026-12-06T01:05:45.347623+00:00"
+      }
+    ],
+    "requests": 5,
+    "tokens": 13547
+  },
+  "2026-12-07": {
+    "calls": [
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: How much protein do you need in a day",
+        "output_tokens": 493,
+        "ts": "2026-12-07T00:34:43.825978+00:00"
+      },
+      {
+        "input_tokens": 2595,
+        "model": "openai/gpt-oss-120b",
+        "note": "How much protein do you need in a day (primary)",
+        "output_tokens": 2066,
+        "ts": "2026-12-07T00:34:52.601709+00:00"
+      },
+      {
+        "input_tokens": 265,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Less\u2011Oil Palak Paneer \u2013 Light Indian Spinach Curry",
+        "output_tokens": 559,
+        "ts": "2026-12-07T00:35:03.149703+00:00"
+      },
+      {
+        "input_tokens": 3184,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Less\u2011Oil Palak Paneer \u2013 Light Indian Spinach Curry",
+        "output_tokens": 562,
+        "ts": "2026-12-07T00:35:13.504209+00:00"
+      },
+      {
+        "input_tokens": 2025,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: no-knead-crusty-bread-made-at-home",
+        "output_tokens": 3348,
+        "ts": "2026-12-07T01:23:07.620307+00:00"
+      }
+    ],
+    "requests": 5,
+    "tokens": 15358
+  },
+  "2026-12-08": {
+    "calls": [
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Sauteed zucchini with garlic and herbs recipe",
+        "output_tokens": 479,
+        "ts": "2026-12-08T06:14:30.228607+00:00"
+      },
+      {
+        "input_tokens": 2747,
+        "model": "openai/gpt-oss-120b",
+        "note": "Sauteed zucchini with garlic and herbs recipe (primary)",
+        "output_tokens": 2098,
+        "ts": "2026-12-08T06:14:52.932840+00:00"
+      },
+      {
+        "input_tokens": 265,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Moong Dal Chilla: Simple Savory Lentil Crepes",
+        "output_tokens": 679,
+        "ts": "2026-12-08T06:15:02.901174+00:00"
+      },
+      {
+        "input_tokens": 2020,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: sauteed-zucchini-garlic-herbs-recipe",
+        "output_tokens": 1970,
+        "ts": "2026-12-08T06:30:34.591769+00:00"
+      }
+    ],
+    "requests": 4,
+    "tokens": 10519
+  },
+  "2026-12-09": {
+    "calls": [
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Lighter stovetop mac and cheese recipe",
+        "output_tokens": 455,
+        "ts": "2026-12-09T03:54:51.073651+00:00"
+      },
+      {
+        "input_tokens": 2655,
+        "model": "openai/gpt-oss-120b",
+        "note": "Lighter stovetop mac and cheese recipe (primary)",
+        "output_tokens": 2169,
+        "ts": "2026-12-09T03:54:59.999385+00:00"
+      },
+      {
+        "input_tokens": 1351,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Lighter stovetop mac and cheese recipe",
+        "output_tokens": 206,
+        "ts": "2026-12-09T03:55:00.624695+00:00"
+      },
+      {
+        "input_tokens": 265,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Moong Dal Chilla: Simple Savory Lentil Crepes",
+        "output_tokens": 479,
+        "ts": "2026-12-09T03:55:12.429129+00:00"
+      },
+      {
+        "input_tokens": 2902,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Moong Dal Chilla: Simple Savory Lentil Crepes",
+        "output_tokens": 493,
+        "ts": "2026-12-09T03:55:45.043735+00:00"
+      },
+      {
+        "input_tokens": 1954,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: lighter-stovetop-mac-and-cheese",
+        "output_tokens": 2037,
+        "ts": "2026-12-09T04:13:08.460959+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 15226
+  },
+  "2026-12-10": {
+    "calls": [
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Baingan bharta recipe on a gas stove",
+        "output_tokens": 562,
+        "ts": "2026-12-10T07:52:09.961665+00:00"
+      },
+      {
+        "input_tokens": 2685,
+        "model": "openai/gpt-oss-120b",
+        "note": "Baingan bharta recipe on a gas stove (primary)",
+        "output_tokens": 2234,
+        "ts": "2026-12-10T07:52:36.409688+00:00"
+      },
+      {
+        "input_tokens": 1344,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Baingan bharta recipe on a gas stove",
+        "output_tokens": 217,
+        "ts": "2026-12-10T07:52:37.130148+00:00"
+      },
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Overnight Oats with Chia Seeds",
+        "output_tokens": 365,
+        "ts": "2026-12-10T07:52:45.625315+00:00"
+      },
+      {
+        "input_tokens": 2967,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Overnight Oats with Chia Seeds",
+        "output_tokens": 347,
+        "ts": "2026-12-10T07:53:47.249109+00:00"
+      },
+      {
+        "input_tokens": 2002,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: baingan-bharta-on-a-gas-stove",
+        "output_tokens": 2807,
+        "ts": "2026-12-10T08:28:56.381869+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 16051
+  },
+  "2026-12-11": {
+    "calls": [
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Ragi dosa recipe (finger millet crepes)",
+        "output_tokens": 618,
+        "ts": "2026-12-11T09:24:44.167416+00:00"
+      },
+      {
+        "input_tokens": 1359,
+        "model": "openai/gpt-oss-120b",
+        "note": "Ragi dosa recipe (finger millet crepes) (primary)",
+        "output_tokens": 2312,
+        "ts": "2026-12-11T09:24:50.115673+00:00"
+      },
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Sheet Pan Chicken and Vegetables Recipe",
+        "output_tokens": 429,
+        "ts": "2026-12-11T09:25:01.230218+00:00"
+      },
+      {
+        "input_tokens": 2017,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: ragi-dosa-recipe-simple-finger-millet-crepes",
+        "output_tokens": 2000,
+        "ts": "2026-12-11T09:49:36.834186+00:00"
+      }
+    ],
+    "requests": 4,
+    "tokens": 9255
+  },
+  "2026-12-12": {
+    "calls": [
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: How to cook fluffy quinoa on the stove",
+        "output_tokens": 613,
+        "ts": "2026-12-12T09:53:52.230987+00:00"
+      },
+      {
+        "input_tokens": 2655,
+        "model": "openai/gpt-oss-120b",
+        "note": "How to cook fluffy quinoa on the stove (primary)",
+        "output_tokens": 1798,
+        "ts": "2026-12-12T09:54:18.622596+00:00"
+      },
+      {
+        "input_tokens": 1325,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: How to cook fluffy quinoa on the stove",
+        "output_tokens": 314,
+        "ts": "2026-12-12T09:54:19.572729+00:00"
+      },
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Sheet Pan Chicken and Vegetables Recipe",
+        "output_tokens": 470,
+        "ts": "2026-12-12T09:54:28.963526+00:00"
+      },
+      {
+        "input_tokens": 2957,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Sheet Pan Chicken and Vegetables Recipe",
+        "output_tokens": 487,
+        "ts": "2026-12-12T09:54:59.328159+00:00"
+      },
+      {
+        "input_tokens": 2015,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: how-to-cook-fluffy-quinoa-on-the-stove",
+        "output_tokens": 1777,
+        "ts": "2026-12-12T10:14:07.674505+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 14930
+  },
+  "2026-12-13": {
+    "calls": [
+      {
+        "input_tokens": 258,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Sprouted moong salad recipe",
+        "output_tokens": 385,
+        "ts": "2026-12-13T07:42:01.620613+00:00"
+      },
+      {
+        "input_tokens": 2603,
+        "model": "openai/gpt-oss-120b",
+        "note": "Sprouted moong salad recipe (primary)",
+        "output_tokens": 2253,
+        "ts": "2026-12-13T07:42:24.119505+00:00"
+      },
+      {
+        "input_tokens": 1273,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Sprouted moong salad recipe",
+        "output_tokens": 476,
+        "ts": "2026-12-13T07:42:25.445999+00:00"
+      },
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Masoor Dal Tadka for Beginners",
+        "output_tokens": 455,
+        "ts": "2026-12-13T07:42:34.389272+00:00"
+      },
+      {
+        "input_tokens": 2271,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Masoor Dal Tadka for Beginners",
+        "output_tokens": 331,
+        "ts": "2026-12-13T07:43:16.393911+00:00"
+      },
+      {
+        "input_tokens": 264,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: One-Pot Lentil Soup: Simple, Hearty Recipe",
+        "output_tokens": 551,
+        "ts": "2026-12-13T07:44:22.734899+00:00"
+      },
+      {
+        "input_tokens": 2892,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: One-Pot Lentil Soup: Simple, Hearty Recipe",
+        "output_tokens": 738,
+        "ts": "2026-12-13T07:44:52.782307+00:00"
+      },
+      {
+        "input_tokens": 1997,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: sprouted-moong-salad-fresh-protein-rich-side-dish",
+        "output_tokens": 1697,
+        "ts": "2026-12-13T08:07:18.080983+00:00"
+      }
+    ],
+    "requests": 8,
+    "tokens": 18703
+  },
+  "2026-12-14": {
+    "calls": [
+      {
+        "input_tokens": 265,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Tandoori chicken recipe in an oven without a tandoor",
+        "output_tokens": 575,
+        "ts": "2026-12-14T08:09:14.216406+00:00"
+      },
+      {
+        "input_tokens": 2691,
+        "model": "openai/gpt-oss-120b",
+        "note": "Tandoori chicken recipe in an oven without a tandoor (primary)",
+        "output_tokens": 2099,
+        "ts": "2026-12-14T08:10:17.501210+00:00"
+      },
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Quick Vegetable Poha for a Healthy Breakfast",
+        "output_tokens": 555,
+        "ts": "2026-12-14T08:10:26.248652+00:00"
+      },
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Quick Vegetable Poha for a Healthy Breakfast",
+        "output_tokens": 608,
+        "ts": "2026-12-14T08:12:33.793200+00:00"
+      },
+      {
+        "input_tokens": 2030,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: oven-tandoori-chicken-simple-home-recipe",
+        "output_tokens": 2177,
+        "ts": "2026-12-14T08:42:19.329062+00:00"
+      }
+    ],
+    "requests": 5,
+    "tokens": 11520
+  },
+  "2026-12-15": {
+    "calls": [
+      {
+        "input_tokens": 262,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Bhindi masala recipe that is not slimy",
+        "output_tokens": 456,
+        "ts": "2026-12-15T14:18:47.030359+00:00"
+      },
+      {
+        "input_tokens": 3132,
+        "model": "openai/gpt-oss-120b",
+        "note": "Bhindi masala recipe that is not slimy (primary)",
+        "output_tokens": 2171,
+        "ts": "2026-12-15T14:19:47.091442+00:00"
+      },
+      {
+        "input_tokens": 1831,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Bhindi masala recipe that is not slimy",
+        "output_tokens": 535,
+        "ts": "2026-12-15T14:19:48.414060+00:00"
+      },
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Quick Vegetable Poha for a Healthy Breakfast",
+        "output_tokens": 447,
+        "ts": "2026-12-15T14:20:04.527281+00:00"
+      },
+      {
+        "input_tokens": 2969,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Quick Vegetable Poha for a Healthy Breakfast",
+        "output_tokens": 625,
+        "ts": "2026-12-15T14:20:50.439280+00:00"
+      },
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Baked Salmon with Lemon in 20 Minutes",
+        "output_tokens": 387,
+        "ts": "2026-12-15T14:21:56.703791+00:00"
+      },
+      {
+        "input_tokens": 2079,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: non-slimy-bhindi-masala-simple-step-by-step-recipe",
+        "output_tokens": 1359,
+        "ts": "2026-12-15T14:47:20.888333+00:00"
+      }
+    ],
+    "requests": 7,
+    "tokens": 16774
+  },
+  "2026-12-16": {
+    "calls": [
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Egg fried rice recipe with leftover rice",
+        "output_tokens": 387,
+        "ts": "2026-12-16T08:46:34.730121+00:00"
+      },
+      {
+        "input_tokens": 1357,
+        "model": "openai/gpt-oss-120b",
+        "note": "Egg fried rice recipe with leftover rice (primary)",
+        "output_tokens": 2501,
+        "ts": "2026-12-16T08:47:12.118930+00:00"
+      },
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Baked Salmon with Lemon in 20 Minutes",
+        "output_tokens": 561,
+        "ts": "2026-12-16T08:47:23.606333+00:00"
+      },
+      {
+        "input_tokens": 3066,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Baked Salmon with Lemon in 20 Minutes",
+        "output_tokens": 635,
+        "ts": "2026-12-16T08:48:02.186264+00:00"
+      },
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Vegetable Rava Upma Recipe",
+        "output_tokens": 444,
+        "ts": "2026-12-16T08:49:08.522363+00:00"
+      },
+      {
+        "input_tokens": 1916,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: easy-egg-fried-rice-with-leftover-rice",
+        "output_tokens": 1669,
+        "ts": "2026-12-16T08:59:23.666258+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 13315
+  },
+  "2026-12-17": {
+    "calls": [
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Methi thepla recipe for travel",
+        "output_tokens": 450,
+        "ts": "2026-12-17T00:30:43.270596+00:00"
+      },
+      {
+        "input_tokens": 1357,
+        "model": "openai/gpt-oss-120b",
+        "note": "Methi thepla recipe for travel (primary)",
+        "output_tokens": 2093,
+        "ts": "2026-12-17T00:30:49.372531+00:00"
+      },
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Vegetable Rava Upma Recipe",
+        "output_tokens": 480,
+        "ts": "2026-12-17T00:31:05.985502+00:00"
+      },
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Vegetable Rava Upma Recipe",
+        "output_tokens": 419,
+        "ts": "2026-12-17T00:32:13.393114+00:00"
+      },
+      {
+        "input_tokens": 1977,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: methi-thepla-for-travel-easy-portable-flatbread",
+        "output_tokens": 2269,
+        "ts": "2026-12-17T01:00:28.781623+00:00"
+      }
+    ],
+    "requests": 5,
+    "tokens": 9822
+  },
+  "2026-12-18": {
+    "calls": [
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Crispy baked sweet potato fries recipe",
+        "output_tokens": 513,
+        "ts": "2026-12-17T22:23:08.920415+00:00"
+      },
+      {
+        "input_tokens": 2825,
+        "model": "openai/gpt-oss-120b",
+        "note": "Crispy baked sweet potato fries recipe (primary)",
+        "output_tokens": 1904,
+        "ts": "2026-12-17T22:23:15.721746+00:00"
+      },
+      {
+        "input_tokens": 1553,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Crispy baked sweet potato fries recipe",
+        "output_tokens": 345,
+        "ts": "2026-12-17T22:23:16.760739+00:00"
+      },
+      {
+        "input_tokens": 265,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: No\u2011Cook Chickpea Salad \u2013 Fresh, Protein\u2011Rich Meal",
+        "output_tokens": 601,
+        "ts": "2026-12-17T22:23:26.969871+00:00"
+      },
+      {
+        "input_tokens": 265,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: No\u2011Cook Chickpea Salad \u2013 Fresh, Protein\u2011Rich Meal",
+        "output_tokens": 625,
+        "ts": "2026-12-17T22:24:35.762789+00:00"
+      },
+      {
+        "input_tokens": 2971,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: No\u2011Cook Chickpea Salad \u2013 Fresh, Protein\u2011Rich Meal",
+        "output_tokens": 310,
+        "ts": "2026-12-17T22:24:39.337261+00:00"
+      },
+      {
+        "input_tokens": 2018,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: crispy-baked-sweet-potato-fries",
+        "output_tokens": 1841,
+        "ts": "2026-12-17T22:59:06.259233+00:00"
+      }
+    ],
+    "requests": 7,
+    "tokens": 16296
+  },
+  "2026-12-19": {
+    "calls": [
+      {
+        "input_tokens": 262,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Coconut chutney recipe for dosa and idli",
+        "output_tokens": 627,
+        "ts": "2026-12-18T22:18:47.583219+00:00"
+      },
+      {
+        "input_tokens": 2661,
+        "model": "openai/gpt-oss-120b",
+        "note": "Coconut chutney recipe for dosa and idli (primary)",
+        "output_tokens": 2445,
+        "ts": "2026-12-18T22:19:13.874171+00:00"
+      },
+      {
+        "input_tokens": 1358,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Coconut chutney recipe for dosa and idli",
+        "output_tokens": 635,
+        "ts": "2026-12-18T22:19:15.511521+00:00"
+      },
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Canned Chickpeas Chana Masala Recipe",
+        "output_tokens": 532,
+        "ts": "2026-12-18T22:19:24.111179+00:00"
+      },
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Canned Chickpeas Chana Masala Recipe",
+        "output_tokens": 492,
+        "ts": "2026-12-18T22:20:35.976791+00:00"
+      },
+      {
+        "input_tokens": 2934,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Canned Chickpeas Chana Masala Recipe",
+        "output_tokens": 426,
+        "ts": "2026-12-18T22:20:44.925021+00:00"
+      },
+      {
+        "input_tokens": 2021,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: coconut-chutney-recipe-for-dosa-and-idli",
+        "output_tokens": 2213,
+        "ts": "2026-12-18T23:00:03.324568+00:00"
+      }
+    ],
+    "requests": 7,
+    "tokens": 17128
+  },
+  "2026-12-20": {
+    "calls": [
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: No-bake peanut butter energy balls recipe",
+        "output_tokens": 596,
+        "ts": "2026-12-19T21:36:08.741059+00:00"
+      },
+      {
+        "input_tokens": 2715,
+        "model": "openai/gpt-oss-120b",
+        "note": "No-bake peanut butter energy balls recipe (primary)",
+        "output_tokens": 1947,
+        "ts": "2026-12-19T21:36:40.213553+00:00"
+      },
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Easy Vegetable Stir Fry with Homemade Sauce",
+        "output_tokens": 545,
+        "ts": "2026-12-19T21:36:47.964517+00:00"
+      },
+      {
+        "input_tokens": 2903,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Easy Vegetable Stir Fry with Homemade Sauce",
+        "output_tokens": 650,
+        "ts": "2026-12-19T21:37:28.145494+00:00"
+      },
+      {
+        "input_tokens": 264,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Besan Chilla Recipe \u2013 Simple Chickpea Flour Pancakes",
+        "output_tokens": 500,
+        "ts": "2026-12-19T21:38:34.109998+00:00"
+      },
+      {
+        "input_tokens": 3001,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Besan Chilla Recipe \u2013 Simple Chickpea Flour Pancakes",
+        "output_tokens": 639,
+        "ts": "2026-12-19T21:38:47.843401+00:00"
+      },
+      {
+        "input_tokens": 2040,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: no-bake-peanut-butter-energy-balls",
+        "output_tokens": 2385,
+        "ts": "2026-12-19T22:28:03.452056+00:00"
+      }
+    ],
+    "requests": 7,
+    "tokens": 18704
+  },
+  "2026-12-21": {
+    "calls": [
+      {
+        "input_tokens": 258,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Garlic sauteed spinach recipe",
+        "output_tokens": 524,
+        "ts": "2026-12-20T21:51:46.487244+00:00"
+      },
+      {
+        "input_tokens": 2744,
+        "model": "openai/gpt-oss-120b",
+        "note": "Garlic sauteed spinach recipe (primary)",
+        "output_tokens": 1801,
+        "ts": "2026-12-20T21:51:54.033215+00:00"
+      },
+      {
+        "input_tokens": 1469,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Garlic sauteed spinach recipe",
+        "output_tokens": 550,
+        "ts": "2026-12-20T21:51:55.134399+00:00"
+      },
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Low Sugar Granola Recipe for a Healthy Breakfast",
+        "output_tokens": 392,
+        "ts": "2026-12-20T21:52:04.903660+00:00"
+      },
+      {
+        "input_tokens": 261,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Low Sugar Granola Recipe for a Healthy Breakfast",
+        "output_tokens": 398,
+        "ts": "2026-12-20T21:53:17.088698+00:00"
+      },
+      {
+        "input_tokens": 2895,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Low Sugar Granola Recipe for a Healthy Breakfast",
+        "output_tokens": 377,
+        "ts": "2026-12-20T21:53:31.115142+00:00"
+      },
+      {
+        "input_tokens": 1921,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: garlic-sauteed-spinach-quick-nutritious-side",
+        "output_tokens": 1845,
+        "ts": "2026-12-20T22:40:48.764796+00:00"
+      }
+    ],
+    "requests": 7,
+    "tokens": 15696
+  },
+  "2026-12-22": {
+    "calls": [
+      {
+        "input_tokens": 263,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Egg curry recipe (anda curry) for weeknights",
+        "output_tokens": 367,
+        "ts": "2026-12-22T00:57:04.846280+00:00"
+      },
+      {
+        "input_tokens": 2658,
+        "model": "openai/gpt-oss-120b",
+        "note": "Egg curry recipe (anda curry) for weeknights (primary)",
+        "output_tokens": 2021,
+        "ts": "2026-12-22T00:57:10.726329+00:00"
+      },
+      {
+        "input_tokens": 264,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Lauki Sabzi Recipe: Simple Bottle Gourd Curry",
+        "output_tokens": 654,
+        "ts": "2026-12-22T00:57:17.615514+00:00"
+      },
+      {
+        "input_tokens": 2483,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Lauki Sabzi Recipe: Simple Bottle Gourd Curry",
+        "output_tokens": 376,
+        "ts": "2026-12-22T00:57:20.084096+00:00"
+      },
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Aloo Gobi Without Deep Frying",
+        "output_tokens": 615,
+        "ts": "2026-12-22T00:58:26.175618+00:00"
+      },
+      {
+        "input_tokens": 3040,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Aloo Gobi Without Deep Frying",
+        "output_tokens": 506,
+        "ts": "2026-12-22T00:58:29.371006+00:00"
+      },
+      {
+        "input_tokens": 1523,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh fact-check: Aloo Gobi Without Deep Frying",
+        "output_tokens": 385,
+        "ts": "2026-12-22T00:58:30.220613+00:00"
+      },
+      {
+        "input_tokens": 2030,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: quick-egg-curry-recipe-for-weeknight-meals",
+        "output_tokens": 1558,
+        "ts": "2026-12-22T01:47:31.575648+00:00"
+      }
+    ],
+    "requests": 8,
+    "tokens": 19003
+  },
+  "2026-12-23": {
+    "calls": [
+      {
+        "input_tokens": 257,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Turkey and bean chili recipe",
+        "output_tokens": 469,
+        "ts": "2026-12-22T23:27:33.495917+00:00"
+      },
+      {
+        "input_tokens": 2614,
+        "model": "openai/gpt-oss-120b",
+        "note": "Turkey and bean chili recipe (primary)",
+        "output_tokens": 1945,
+        "ts": "2026-12-22T23:27:38.278578+00:00"
+      },
+      {
+        "input_tokens": 263,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Ragi Dosa Recipe: Simple Finger Millet Crepes",
+        "output_tokens": 544,
+        "ts": "2026-12-22T23:27:46.584957+00:00"
+      },
+      {
+        "input_tokens": 263,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Ragi Dosa Recipe: Simple Finger Millet Crepes",
+        "output_tokens": 587,
+        "ts": "2026-12-22T23:28:54.478063+00:00"
+      },
+      {
+        "input_tokens": 2968,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Ragi Dosa Recipe: Simple Finger Millet Crepes",
+        "output_tokens": 372,
+        "ts": "2026-12-22T23:28:57.064406+00:00"
+      },
+      {
+        "input_tokens": 2009,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: hearty-turkey-bean-chili",
+        "output_tokens": 2676,
+        "ts": "2026-12-22T23:56:21.924450+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 14967
+  }
+}

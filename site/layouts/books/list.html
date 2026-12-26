@@ -1,0 +1,32 @@
+{{ define "main" }}
+<div class="page-head">
+<h1>{{ replace .Title "E-b" "E‑b" }}</h1>
+<p class="tagline">{{ len (where .Pages "Params.category" "!=" "Bundle") }} instant PDF downloads. Pay securely with UPI, cards or net banking.</p>
+</div>
+{{ $books := where .Pages "Draft" false }}
+{{ with where $books "Params.category" "Bundle" }}{{ range first 1 . }}
+<a class="bundle-banner" href="{{ .RelPermalink }}">
+  <img src="{{ .Params.cover | absURL }}" alt="{{ .Title }}" loading="lazy" width="200" height="300">
+  <div class="bundle-text">
+    <span class="bundle-kicker">Best value</span>
+    <strong>{{ replace .Title "E-b" "E‑b" }}</strong>
+    <p>{{ .Description }}</p>
+    <span class="bundle-cta"><span class="price">&#8377;{{ .Params.price }}</span><span class="buy-btn small-btn">View bundle &rarr;</span></span>
+  </div>
+</a>
+{{ end }}{{ end }}
+
+{{ $order := slice "Meal plans" "Health goals" "Fitness" "Diet" "Everyday cooking" "Family" "Regional" "Festive" "Non-veg" "Healthy cooking" "Ingredients" "Drinks & sweets" }}
+{{ $seen := slice "Bundle" }}
+<nav class="cat-nav" aria-label="E-book categories">{{ range $order }}{{ if where $books "Params.category" . }}<a href="#{{ . | urlize }}">{{ . }}</a>{{ end }}{{ end }}</nav>
+{{ range $order }}
+  {{ $cat := . }}{{ $seen = $seen | append $cat }}
+  {{ with where $books "Params.category" $cat }}
+  <h2 id="{{ $cat | urlize }}">{{ $cat }}</h2>
+  <div class="book-grid">{{ range .ByWeight }}{{ partial "book-card.html" . }}{{ end }}</div>
+  {{ end }}
+{{ end }}
+{{/* Any category added later in the admin panel */}}
+{{ $others := slice }}{{ range $books }}{{ if not (in $seen .Params.category) }}{{ $others = $others | append . }}{{ end }}{{ end }}
+{{ with $others }}<h2>More e-books</h2><div class="book-grid">{{ range . }}{{ partial "book-card.html" . }}{{ end }}</div>{{ end }}
+{{ end }}

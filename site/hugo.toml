@@ -1,0 +1,30 @@
+baseURL = "https://autonomous-money-making-system.pages.dev/"
+locale = "en-us"
+title = "Nourish"
+
+[params]
+  tagline = "Practical, no-hype healthy recipes, home cooking, and everyday nutrition -- including Indian cuisine."
+  disclosureText = "This site uses AI assistance to draft articles, which are published with that disclosure. Some links may be affiliate links -- we may earn a commission at no extra cost to you."
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[sitemap]
+  changefreq = "weekly"
+
+[related]
+  threshold = 0
+  includeNewer = true
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[minify.tdewolff.html]
+  # Keep attribute quotes so verification tags (Pinterest p:domain_verify)
+  # match exactly what the verifier looks for.
+  keepQuotes = true

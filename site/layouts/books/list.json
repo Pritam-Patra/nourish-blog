@@ -1,0 +1,18 @@
+{{- /* Catalogue read by the checkout functions (functions/_lib.js):
+  slug -> title, price, files, buy_url. The bundle (category "Bundle")
+  always gets every other published book's files, so books added later
+  in the admin panel join the bundle automatically. */ -}}
+{{- $books := where .Pages "Draft" false -}}
+{{- $allFiles := slice -}}
+{{- range $books -}}
+  {{- if ne .Params.category "Bundle" -}}
+    {{- range (.Params.files | default slice) -}}{{- $allFiles = $allFiles | append . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $out := dict -}}
+{{- range $books -}}
+  {{- $files := .Params.files | default slice -}}
+  {{- if eq .Params.category "Bundle" -}}{{- $files = $allFiles -}}{{- end -}}
+  {{- $out = merge $out (dict .File.ContentBaseName (dict "title" .Title "price" .Params.price "files" $files "buy_url" (.Params.buy_url | default ""))) -}}
+{{- end -}}
+{{- $out | jsonify -}}
