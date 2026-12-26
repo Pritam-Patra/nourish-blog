@@ -9,6 +9,10 @@
 <body>
   <!-- Sveltia CMS (free, open source, Decap-compatible). Sign in with a
        GitHub fine-grained personal access token; see README step 16. -->
-  <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js" type="module"></script>
+  <!-- Older Chrome support; must load first. -->
+  <script src="/admin/compat.js"></script>
+  <!-- Fixed version + checksum: an update can't break or tamper with the panel. -->
+  <script src="https://unpkg.com/@sveltia/cms@5.24.0/dist/sveltia-cms.js" type="module" crossorigin="anonymous"
+          integrity="sha384-e2J6UYId/LOXGD/6Kz/rODVfaF+nCWaocdoo8pTVXwieeMlQT33T8jKvQglOpg6O"></script>
 </body>
 </html>
