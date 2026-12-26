@@ -14,6 +14,9 @@ cook_time_minutes: 10
 servings: 2
 ingredients: ["2 cups cooked leftover rice (chilled)", "2 large eggs", "1 cup mixed vegetables (peas, carrots, corn)", "2 tbsp soy sauce (low\u2011sodium)", "1 tbsp sesame oil", "2 tsp vegetable oil", "2 green onions, sliced", "\u00bd tsp grated ginger", "1 clove garlic, minced", "pinch of black pepper", "optional: 1 tsp toasted sesame seeds"]
 ingredient_photos: ["rice", "eggs", "carrot", "peas", "corn", "sesame", "onion", "ginger"]
+research_attempts: 1
+references: [{"n": 1, "title": "Clinical and mechanistic evidence on metabolic effects of oat β-glucan, rice bran, and unripe banana flour: a systematic review with mechanism-informed synthesis", "authors": "Isyrofi AN et al.", "journal": "Journal of nutritional science", "year": "2026", "doi": "10.1017/jns.2026.10127", "url": "https://doi.org/10.1017/jns.2026.10127", "kind": "systematic review"}, {"n": 2, "title": "Effects of instant white rice, instant brown rice, and glucose solution on glycemic responses in individuals with and without postprandial distress syndrome: a randomized crossover trial with exploratory subgroup analyses", "authors": "Zhu R et al.", "journal": "Food & function", "year": "2026", "doi": "10.1039/d6fo03437c", "url": "https://doi.org/10.1039/d6fo03437c", "kind": "randomized controlled trial"}]
+lastmod: "2026-12-26T16:43:29Z"
 ---
 # Easy Egg Fried Rice with Leftover Rice  
 
@@ -92,3 +95,8 @@ Looking for a wok? [Browse options on Amazon](https://www.amazon.in/s?k=wok&tag=
 
 *As an Amazon Associate we earn from qualifying purchases.*
 
+## What the research says
+
+- Whole‑grain rice (e.g., brown rice) contributes dietary fiber, and systematic reviews of fiber‑rich foods—including rice bran—show that fiber can help improve post‑meal blood‑sugar control and support healthier blood‑lipid profiles [[1]](#ref-1).
+
+- Direct comparisons of instant white rice and instant brown rice have demonstrated that brown rice produces a lower post‑prandial glucose response than white rice, suggesting that choosing brown rice for fried rice can lead to a more gradual rise in blood sugar after the meal [[2]](#ref-2).

@@ -14,7 +14,7 @@ cook_time_minutes: 10
 servings: 4
 ingredients: ["1 cup ragi flour (finger millet flour)", "1/4 cup rice flour", "1/2 cup urad dal, soaked 4 hrs", "1/2 tsp fenugreek seeds (methi)", "1/2 tsp salt", "water as needed", "1 tbsp oil (for cooking)", "optional: 1/4 cup finely chopped onion", "1 tbsp chopped cilantro", "1/4 tsp cumin seeds"]
 ingredient_photos: ["ragi", "rice", "urad-dal", "methi", "onion", "cumin"]
-research_attempts: 2
+research_attempts: 3
 ---
 # Ragi Dosa Recipe: Simple Finger Millet Crepes  
 

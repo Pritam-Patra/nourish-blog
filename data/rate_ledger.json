@@ -1866,5 +1866,53 @@
     ],
     "requests": 6,
     "tokens": 14967
+  },
+  "2026-12-26": {
+    "calls": [
+      {
+        "input_tokens": 259,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Cauliflower rice recipe on the stove",
+        "output_tokens": 546,
+        "ts": "2026-12-26T16:42:04.333105+00:00"
+      },
+      {
+        "input_tokens": 2611,
+        "model": "openai/gpt-oss-120b",
+        "note": "Cauliflower rice recipe on the stove (primary)",
+        "output_tokens": 1824,
+        "ts": "2026-12-26T16:42:09.450560+00:00"
+      },
+      {
+        "input_tokens": 1274,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Cauliflower rice recipe on the stove",
+        "output_tokens": 250,
+        "ts": "2026-12-26T16:42:09.941792+00:00"
+      },
+      {
+        "input_tokens": 263,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Ragi Dosa Recipe: Simple Finger Millet Crepes",
+        "output_tokens": 508,
+        "ts": "2026-12-26T16:42:17.949610+00:00"
+      },
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Easy Egg Fried Rice with Leftover Rice",
+        "output_tokens": 532,
+        "ts": "2026-12-26T16:43:25.889784+00:00"
+      },
+      {
+        "input_tokens": 2999,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Easy Egg Fried Rice with Leftover Rice",
+        "output_tokens": 662,
+        "ts": "2026-12-26T16:43:29.749014+00:00"
+      }
+    ],
+    "requests": 6,
+    "tokens": 11988
   }
 }
