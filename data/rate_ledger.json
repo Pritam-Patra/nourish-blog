@@ -1951,9 +1951,16 @@
         "note": "refresh section: Methi Thepla for Travel: Easy Portable Flatbread",
         "output_tokens": 430,
         "ts": "2026-12-26T22:18:35.507794+00:00"
+      },
+      {
+        "input_tokens": 2093,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: punjabi-kadhi-recipe-with-yogurt-and-besan",
+        "output_tokens": 2357,
+        "ts": "2026-12-26T22:57:11.849439+00:00"
       }
     ],
-    "requests": 4,
-    "tokens": 10365
+    "requests": 5,
+    "tokens": 14815
   }
 }
