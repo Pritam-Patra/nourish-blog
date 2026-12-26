@@ -15,6 +15,9 @@ servings: 4
 ingredients: ["2 cups whole wheat flour (atta)", "1 cup fresh methi leaves (fenugreek), finely chopped", "1/2 cup plain yogurt (curd)", "2 tbsp gram flour (besan)", "1 tsp turmeric (haldi)", "1 tsp red chili powder", "1 tsp cumin seeds (jeera)", "1 tsp ajwain (carom seeds)", "1 tsp sugar", "1 tsp salt", "2 tbsp oil + extra for cooking", "Water as needed"]
 ingredient_photos: ["atta", "methi", "curd", "besan", "ajwain", "turmeric", "cumin"]
 cover_photo: "methi-thepla"
+research_attempts: 1
+references: [{"n": 1, "title": "Fenugreek Is Superior to Guar Gum, Locust Bean Gum and Tara Gum for Metabolic Health: A Systematic Review", "authors": "Juhász AE et al.", "journal": "Nutrients", "year": "2026", "doi": "10.3390/nu18142394", "url": "https://doi.org/10.3390/nu18142394", "kind": "systematic review"}, {"n": 2, "title": "Therapeutic effect of fenugreek supplementation on type 2 diabetes mellitus: A systematic review and meta-analysis of clinical trials", "authors": "Vajdi M et al.", "journal": "Heliyon", "year": "2024", "doi": "10.1016/j.heliyon.2024.e36649", "url": "https://doi.org/10.1016/j.heliyon.2024.e36649", "kind": "systematic review"}, {"n": 3, "title": "Sprouted Fenugreek-Enriched Wheat Flatbread Attenuates Postprandial Glycemic and Insulinemic Responses in Healthy Adults: A Randomized Crossover Pilot Study", "authors": "Saeed S et al.", "journal": "Nutrients", "year": "2026", "doi": "10.3390/nu18172811", "url": "https://doi.org/10.3390/nu18172811", "kind": "randomized controlled trial"}]
+lastmod: "2026-12-26T22:18:35Z"
 ---
 # Methi Thepla for Travel: Easy Portable Flatbread  
 
@@ -106,3 +109,7 @@ Looking for a meal prep containers? [Browse options on Amazon](https://www.amazo
 
 *As an Amazon Associate we earn from qualifying purchases.*
 
+## What the research says
+
+- Fenugreek (the primary component of methi thepla) has been shown in systematic reviews to improve glycemic control and lipid profiles in both healthy adults and people with metabolic concerns, suggesting that regular inclusion of fenugreek‑rich foods may support overall metabolic health [[1]](#ref-1)[[2]](#ref-2).  
+- Adding sprouted fenugreek to wheat‑based flatbreads was found to lower post‑meal blood glucose and insulin spikes in a randomized crossover trial, indicating that the combination of whole‑grain flour and fenugreek leaves can produce a flatter glycemic response compared with plain wheat flatbread [[3]](#ref-3).

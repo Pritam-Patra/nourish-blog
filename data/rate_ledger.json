@@ -1921,5 +1921,39 @@
     ],
     "requests": 7,
     "tokens": 15201
+  },
+  "2026-12-27": {
+    "calls": [
+      {
+        "input_tokens": 262,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Punjabi kadhi recipe with yogurt and besan",
+        "output_tokens": 564,
+        "ts": "2026-12-26T22:18:15.685044+00:00"
+      },
+      {
+        "input_tokens": 2694,
+        "model": "openai/gpt-oss-120b",
+        "note": "Punjabi kadhi recipe with yogurt and besan (primary)",
+        "output_tokens": 2647,
+        "ts": "2026-12-26T22:18:22.950366+00:00"
+      },
+      {
+        "input_tokens": 263,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh queries: Methi Thepla for Travel: Easy Portable Flatbread",
+        "output_tokens": 402,
+        "ts": "2026-12-26T22:18:32.561711+00:00"
+      },
+      {
+        "input_tokens": 3103,
+        "model": "openai/gpt-oss-120b",
+        "note": "refresh section: Methi Thepla for Travel: Easy Portable Flatbread",
+        "output_tokens": 430,
+        "ts": "2026-12-26T22:18:35.507794+00:00"
+      }
+    ],
+    "requests": 4,
+    "tokens": 10365
   }
 }
