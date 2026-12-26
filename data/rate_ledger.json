@@ -1910,9 +1910,16 @@
         "note": "refresh section: Easy Egg Fried Rice with Leftover Rice",
         "output_tokens": 662,
         "ts": "2026-12-26T16:43:29.749014+00:00"
+      },
+      {
+        "input_tokens": 1941,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: stovetop-cauliflower-rice-simple-low-carb-side",
+        "output_tokens": 1272,
+        "ts": "2026-12-26T16:45:21.103822+00:00"
       }
     ],
-    "requests": 6,
-    "tokens": 11988
+    "requests": 7,
+    "tokens": 15201
   }
 }
