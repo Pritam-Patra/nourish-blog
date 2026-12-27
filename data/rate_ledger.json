@@ -1985,9 +1985,16 @@
         "note": "fact-check: Shakshuka recipe for two",
         "output_tokens": 512,
         "ts": "2026-12-27T22:36:24.639079+00:00"
+      },
+      {
+        "input_tokens": 2046,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: shakshuka-for-two-simple-one-pan-breakfast",
+        "output_tokens": 2194,
+        "ts": "2026-12-27T23:09:04.634128+00:00"
       }
     ],
-    "requests": 3,
-    "tokens": 7411
+    "requests": 4,
+    "tokens": 11651
   }
 }
