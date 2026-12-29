@@ -2030,5 +2030,32 @@
     ],
     "requests": 4,
     "tokens": 11776
+  },
+  "2026-12-30": {
+    "calls": [
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Baked oatmeal cups recipe for meal prep",
+        "output_tokens": 644,
+        "ts": "2026-12-29T23:53:50.953785+00:00"
+      },
+      {
+        "input_tokens": 2682,
+        "model": "openai/gpt-oss-120b",
+        "note": "Baked oatmeal cups recipe for meal prep (primary)",
+        "output_tokens": 2461,
+        "ts": "2026-12-29T23:53:56.776581+00:00"
+      },
+      {
+        "input_tokens": 1394,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Baked oatmeal cups recipe for meal prep",
+        "output_tokens": 558,
+        "ts": "2026-12-29T23:53:57.814276+00:00"
+      }
+    ],
+    "requests": 3,
+    "tokens": 7999
   }
 }
