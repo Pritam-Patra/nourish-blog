@@ -1996,5 +1996,32 @@
     ],
     "requests": 4,
     "tokens": 11651
+  },
+  "2026-12-29": {
+    "calls": [
+      {
+        "input_tokens": 257,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Mint coriander chutney recipe",
+        "output_tokens": 431,
+        "ts": "2026-12-29T02:03:42.179925+00:00"
+      },
+      {
+        "input_tokens": 2979,
+        "model": "openai/gpt-oss-120b",
+        "note": "Mint coriander chutney recipe (primary)",
+        "output_tokens": 1863,
+        "ts": "2026-12-29T02:04:15.927348+00:00"
+      },
+      {
+        "input_tokens": 1647,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Mint coriander chutney recipe",
+        "output_tokens": 288,
+        "ts": "2026-12-29T02:04:16.398427+00:00"
+      }
+    ],
+    "requests": 3,
+    "tokens": 7465
   }
 }
