@@ -2064,5 +2064,25 @@
     ],
     "requests": 4,
     "tokens": 12298
+  },
+  "2026-12-31": {
+    "calls": [
+      {
+        "input_tokens": 262,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Mixed vegetable sabzi recipe to eat with roti",
+        "output_tokens": 403,
+        "ts": "2026-12-30T23:55:20.236715+00:00"
+      },
+      {
+        "input_tokens": 2678,
+        "model": "openai/gpt-oss-120b",
+        "note": "Mixed vegetable sabzi recipe to eat with roti (primary)",
+        "output_tokens": 2230,
+        "ts": "2026-12-30T23:55:25.588982+00:00"
+      }
+    ],
+    "requests": 2,
+    "tokens": 5573
   }
 }
