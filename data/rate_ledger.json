@@ -2091,5 +2091,32 @@
     ],
     "requests": 3,
     "tokens": 9731
+  },
+  "2027-01-01": {
+    "calls": [
+      {
+        "input_tokens": 260,
+        "model": "openai/gpt-oss-120b",
+        "note": "research queries: Whole wheat banana bread recipe with less sugar",
+        "output_tokens": 379,
+        "ts": "2026-12-31T23:50:56.061365+00:00"
+      },
+      {
+        "input_tokens": 2735,
+        "model": "openai/gpt-oss-120b",
+        "note": "Whole wheat banana bread recipe with less sugar (primary)",
+        "output_tokens": 1985,
+        "ts": "2026-12-31T23:51:01.394602+00:00"
+      },
+      {
+        "input_tokens": 1388,
+        "model": "openai/gpt-oss-120b",
+        "note": "fact-check: Whole wheat banana bread recipe with less sugar",
+        "output_tokens": 282,
+        "ts": "2026-12-31T23:51:02.032483+00:00"
+      }
+    ],
+    "requests": 3,
+    "tokens": 7029
   }
 }
