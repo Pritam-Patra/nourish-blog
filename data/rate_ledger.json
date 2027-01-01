@@ -2114,9 +2114,16 @@
         "note": "fact-check: Whole wheat banana bread recipe with less sugar",
         "output_tokens": 282,
         "ts": "2026-12-31T23:51:02.032483+00:00"
+      },
+      {
+        "input_tokens": 1987,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: whole-wheat-banana-bread-with-less-sugar",
+        "output_tokens": 2080,
+        "ts": "2027-01-01T00:54:00.662381+00:00"
       }
     ],
-    "requests": 3,
-    "tokens": 7029
+    "requests": 4,
+    "tokens": 11096
   }
 }
