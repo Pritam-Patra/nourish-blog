@@ -2148,9 +2148,16 @@
         "note": "fact-check: healthy indian food",
         "output_tokens": 308,
         "ts": "2027-01-01T23:59:29.688674+00:00"
+      },
+      {
+        "input_tokens": 2078,
+        "model": "openai/gpt-oss-120b",
+        "note": "short: healthy-indian-chickpea-curry",
+        "output_tokens": 2762,
+        "ts": "2027-01-02T00:54:30.811390+00:00"
       }
     ],
-    "requests": 3,
-    "tokens": 7639
+    "requests": 4,
+    "tokens": 12479
   }
 }
